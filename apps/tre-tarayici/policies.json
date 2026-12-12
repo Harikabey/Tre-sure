@@ -1,0 +1,17 @@
+{
+  "allowed_sites": [
+    "*"
+  ],
+  "search_engine": "duckduckgo",
+  "api_permissions": {
+    "javascript": true,
+    "local_storage": true,
+    "plugins": false,
+    "clipboard": false,
+    "geolocation": false,
+    "camera": false,
+    "microphone": false,
+    "screen_capture": false,
+    "notifications": false
+  }
+}
