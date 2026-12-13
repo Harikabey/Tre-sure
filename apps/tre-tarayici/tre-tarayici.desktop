@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Tre Tarayıcı
+Exec=/usr/bin/python3 /usr/local/bin/tre-tarayici.py
+Path=/usr/local/bin
+Terminal=false
+Categories=Network;WebBrowser;

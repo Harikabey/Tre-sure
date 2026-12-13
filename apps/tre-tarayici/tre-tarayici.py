@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 from urllib.parse import quote_plus
 
-from PyQt5.QtCore import QUrl
+from PyQt5.QtCore import Qt, QUrl
 from PyQt5.QtWebEngineWidgets import (
     QWebEnginePage,
     QWebEngineSettings,
@@ -226,6 +226,7 @@ def main():
     destination.add_argument("--search", help="Yapılandırılmış arama motorunda ara")
     arguments = parser.parse_args()
 
+    QApplication.setAttribute(Qt.AA_UseSoftwareOpenGL, True)
     application = QApplication(sys.argv[:1])
     application.setStyle("Fusion")
     browser = TreTarayici()
